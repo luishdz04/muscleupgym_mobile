@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/Muscle Up GYM/OneDrive/Desktop/muscleup-gym/public/**)",
+      "Bash(mkdir:*)",
+      "Bash(copy \"C:\\Users\\Muscle Up GYM\\OneDrive\\Desktop\\muscleup-gym\\public\\logo.png\" \"c:\\Users\\Muscle Up GYM\\OneDrive\\Desktop\\muscleup-gym-mobile\\assets\\images\\logo.png\")",
+      "Bash(npm start --clear)",
+      "Bash(cat:*)",
+      "Read(//c/Users/Muscle Up GYM/OneDrive/Desktop/muscleup-gym/**)",
+      "Bash(npm start:*)",
+      "Bash(taskkill:*)",
+      "Bash(npx expo start:*)",
+      "Bash(NEXT_PUBLIC_SUPABASE_URL=https://tyuuyqypgwvdtpfvumxx.supabase.co SUPABASE_SERVICE_ROLE_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InR5dXV5cXlwZ3d2ZHRwZnZ1bXh4Iiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc0ODkwMDE1MywiZXhwIjoyMDY0NDc2MTUzfQ.sp2fdKF-onXcVqIlJjpeHkTO5kn5rskvVWysQvHIjBg npx tsx scripts/migrate-registration-options.ts)",
+      "Bash(find:*)",
+      "Bash(ls:*)",
+      "Bash(npm install:*)",
+      "Bash(claude mcp add:*)",
+      "Read(//c/Users/Muscle Up GYM/**)",
+      "mcp__supabase__list_tables",
+      "mcp__supabase__execute_sql",
+      "Bash(npx kill-port:*)",
+      "Bash(npx expo:*)",
+      "Bash(npx react-native-community/cli:*)",
+      "Bash(npm uninstall:*)",
+      "Bash(dir:*)",
+      "Bash(copy \"C:\\Users\\Muscle Up GYM\\OneDrive\\Pictures\\logo_app.png\" \"C:\\Users\\Muscle Up GYM\\OneDrive\\Desktop\\muscleup-gym-mobile\\assets\\images\\icon.png\")",
+      "Bash(copy:*)",
+      "Bash(timeout /t 15 /nobreak)"
+    ],
+    "deny": []
+  }
+}
